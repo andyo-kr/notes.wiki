@@ -4,3 +4,4 @@
 
 ## Directories
 
+- [foo/bar](foo/bar_index)
