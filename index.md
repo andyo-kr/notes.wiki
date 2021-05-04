@@ -6,3 +6,4 @@
 
 ## Directories
 
+- [foo](foo/index)
