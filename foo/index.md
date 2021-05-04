@@ -1,7 +1,7 @@
 ## Notes
 
-- [foo/index](foo/index)
-- [foo/thing](foo/thing)
+- [foo\_index](foo/index)
+- [foo\_thing](foo/thing)
 
 ## Directories
 
