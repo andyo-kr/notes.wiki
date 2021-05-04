@@ -7,4 +7,4 @@
 
 **Directories**
 
-- [foo](foo/index)
+- [foo](foo_index)
