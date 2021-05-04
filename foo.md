@@ -1,0 +1,6 @@
+## Notes
+
+- [thing](thing)
+
+## Directories
+
