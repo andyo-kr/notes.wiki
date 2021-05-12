@@ -5,7 +5,8 @@
 - [\_sidebar](_sidebar)
 - [foo\_index](foo_index)
 - [foobar\_index](foobar_index)
+- [index](index)
 
 **Directories**
 
-- [foo](foo_index)
+- [foo](foo/index)
