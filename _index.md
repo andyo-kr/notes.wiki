@@ -5,7 +5,6 @@
 - [_sidebar](_sidebar)
 - [foo_index](foo_index)
 - [foobar_index](foobar_index)
-- [misc_index](misc_index)
 
 ## Directories
 
