@@ -1,6 +1,6 @@
  ## Notes
 
-- [supprt](supprt)
+- [computer-support](computer-support)
 
 ## Directories
 
