@@ -1,2 +1,2 @@
-OF060VL3C5HTD6R.local
-192.168.68.116
+computer name: OF060VL3C5HTD6R.local
+ip: 192.168.68.116
